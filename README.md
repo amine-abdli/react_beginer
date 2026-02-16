@@ -71,5 +71,5 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
 =======
 # react_beginer
-this is ...
->>>>>>> 935a3c3c7ead7893cc8a5655dcb98cef0bcf4656
+
+>>>>>>> Amine Abdli
