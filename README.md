@@ -72,4 +72,4 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # react_beginer
 
->>>>>>> Amine Abdli
+>>>>>>> mouhamed Amine Abdli
